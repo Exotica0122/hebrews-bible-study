@@ -82,6 +82,22 @@ import {
   ReceivedBackScene,
   StillSpeaksScene,
 } from "./scenes/ClothScenes";
+import {
+  BirthrightScene,
+  HeroVaseScene,
+  RaceScene,
+  TrainedScene,
+  UnshakenScene,
+  ZionScene,
+} from "./scenes/VaseScenes";
+import {
+  HeroTheatreScene,
+  OutsideScene,
+  PraiseScene,
+  SameScene,
+  ShepherdScene,
+  WelcomeScene,
+} from "./scenes/TheatreScenes";
 
 export interface DragState {
   dx: number;
@@ -174,4 +190,16 @@ export const registry: Record<SceneId, ComponentType<SceneProps>> = {
   invisible: InvisibleScene,
   notWorthy: NotWorthyScene,
   apartFromUs: ApartFromUsScene,
+  heroVase: HeroVaseScene,
+  race: RaceScene,
+  trained: TrainedScene,
+  birthright: BirthrightScene,
+  zion: ZionScene,
+  unshaken: UnshakenScene,
+  heroTheatre: HeroTheatreScene,
+  welcome: WelcomeScene,
+  same: SameScene,
+  outside: OutsideScene,
+  praise: PraiseScene,
+  shepherd: ShepherdScene,
 };

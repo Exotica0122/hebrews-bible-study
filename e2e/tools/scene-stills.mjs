@@ -8,7 +8,7 @@ import { chromium } from "@playwright/test";
 
 const base = process.env.BASE_URL ?? "http://localhost:3000";
 const OUT = "public/scenes";
-const CHAPTERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+const CHAPTERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13];
 const HEROES = {
   heavens: "hero",
   earth: "heroEarth",
@@ -21,6 +21,8 @@ const HEROES = {
   gold: "heroGold",
   wall: "heroWall",
   cloth: "heroCloth",
+  vase: "heroVase",
+  theatre: "heroTheatre",
 };
 /** Seconds into each loop, at the hold after the event and before the fade out. */
 const MOMENTS = {
@@ -36,6 +38,8 @@ const MOMENTS = {
   heroGold: 9.5,
   heroWall: 9.5,
   heroCloth: 9.5,
+  heroVase: 9.5,
+  heroTheatre: 9.5,
   radiance: 11,
   seal: 9,
   angels: 13,
@@ -96,6 +100,16 @@ const MOMENTS = {
   invisible: 13.2,
   notWorthy: 5.6,
   apartFromUs: 10.4,
+  race: 13,
+  trained: 13,
+  birthright: 14.2,
+  zion: 13,
+  unshaken: 13,
+  welcome: 12.5,
+  same: 13.2,
+  outside: 13,
+  praise: 13.4,
+  shepherd: 12.5,
 };
 const VIEWS = [
   {
