@@ -223,14 +223,15 @@ describe("chapter registry", () => {
   });
 
   it.each([
-    [12, ["1–4", "5–11", "12–17", "18–24", "25–29"], 29],
-    [13, ["1–6", "7–8", "9–14", "15–19", "20–25"], 25],
+    [12, "vase", ["1–4", "5–11", "12–17", "18–24", "25–29"], 29],
+    [13, "theatre", ["1–6", "7–8", "9–14", "15–19", "20–25"], 25],
   ])(
-    "returns chapter %i with five movements covering every verse",
-    async (n, ranges, verses) => {
+    "returns chapter %i in its %s setting with five movements covering every verse",
+    async (n, setting, ranges, verses) => {
       const ch = await getChapter(n);
       expect(ch?.number).toBe(n);
-      expect(ch?.setting).toBeUndefined();
+      expect(ch?.setting).toBe(setting);
+      expect(ch?.movements.every((m) => m.scene && m.art)).toBe(true);
       expect(ch?.movements.map((m) => m.range)).toEqual(ranges);
       for (const lang of ["en", "ko"] as const) {
         expect(

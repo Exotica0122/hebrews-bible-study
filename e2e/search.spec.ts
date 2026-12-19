@@ -166,7 +166,7 @@ test.describe("recently viewed", () => {
   test("a fresh search shows no history", async ({ page }) => {
     await page.goto("/1");
     await openSearch(page);
-    await expect(page.getByText("Hebrews 1–11", { exact: true })).toBeVisible();
+    await expect(page.getByText("Hebrews 1–13", { exact: true })).toBeVisible();
     await expect(recent(page)).toHaveCount(0);
   });
 

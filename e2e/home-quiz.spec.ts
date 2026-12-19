@@ -66,7 +66,7 @@ test.describe("quiz", () => {
   }) => {
     await page.goto("/quiz");
     await page
-      .getByRole("button", { name: "Start · 5 questions from 11 chapters" })
+      .getByRole("button", { name: "Start · 5 questions from 13 chapters" })
       .click();
     for (let i = 1; i <= 5; i++) {
       await expect(page.getByText(`${i} of 5`)).toBeVisible();
@@ -196,7 +196,7 @@ test.describe("quiz", () => {
   });
 
   test("chapters without a quiz are not found", async ({ page }) => {
-    const res = await page.goto("/quiz/12");
+    const res = await page.goto("/quiz/14");
     expect(res?.status()).toBe(404);
   });
 

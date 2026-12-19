@@ -33,6 +33,8 @@ const STAGES: Record<Setting, { scene: SceneId; scrim?: boolean }> = {
   gold: { scene: "heroGold", scrim: true },
   wall: { scene: "heroWall", scrim: true },
   cloth: { scene: "heroCloth", scrim: true },
+  vase: { scene: "heroVase", scrim: true },
+  theatre: { scene: "heroTheatre", scrim: true },
 };
 
 export function Hero({

@@ -23,7 +23,7 @@ function texts(q: QuizQuestion): string[] {
 
 describe("quiz registry", () => {
   it("has a quiz only for live chapters", () => {
-    expect(QUIZ_CHAPTERS).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+    expect(QUIZ_CHAPTERS).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]);
     for (let n = 1; n <= 13; n++) if (hasQuiz(n)) expect(isLive(n)).toBe(true);
   });
 
@@ -34,11 +34,11 @@ describe("quiz registry", () => {
   });
 
   it("returns nothing for a chapter without a quiz", async () => {
-    expect(await getQuiz(12)).toEqual([]);
+    expect(await getQuiz(14)).toEqual([]);
   });
 
   it("loads several chapters at once", async () => {
-    const qs = await getQuizzes([1, 2, 12]);
+    const qs = await getQuizzes([1, 2, 14]);
     expect(qs.length).toBe(QUIZ_COUNTS[1] + QUIZ_COUNTS[2]);
   });
 });

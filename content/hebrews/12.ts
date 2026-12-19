@@ -12,6 +12,8 @@ const MV: Movement[] = [
     id: "m1",
     num: "I",
     range: "1–4",
+    scene: "race",
+    art: "3D · R3F — black figures on a terracotta jar. Before tiers of cheering witnesses, a runner bent under a heavy bundle drops it and runs on toward the light at the finish between two columns. Christ is shown only as that light, in added white, with no human outline.",
     en: {
       title: "The race set before us",
       quote:
@@ -334,6 +336,8 @@ const MV: Movement[] = [
     id: "m2",
     num: "II",
     range: "5–11",
+    scene: "trained",
+    art: "3D · R3F — a father and his son on the jar. The son tries to hold a heavy stone and falls to his knee; the father bends and lifts him; the son raises the stone high, and the tree beside them bears red fruit.",
     en: {
       title: "The Lord disciplines the one he loves",
       quote: "“For the Lord disciplines the one he loves…”",
@@ -578,6 +582,8 @@ const MV: Movement[] = [
     id: "m3",
     num: "III",
     range: "12–17",
+    scene: "birthright",
+    art: "3D · R3F — Esau comes in tired from the hunt with his bow on his back. Jacob sits by the pot on its tripod. Esau hands over the sealed roll of his birthright, takes the bowl of stew, eats, and walks away with only the bowl.",
     en: {
       title: "See to it that no one fails",
       quote:
@@ -924,6 +930,8 @@ const MV: Movement[] = [
     id: "m4",
     num: "IV",
     range: "18–24",
+    scene: "zion",
+    art: "3D · R3F — Sinai fenced off, black with cloud, fire at its peak and lightning, the people standing far back. The frieze turns to Zion: a city in added white on its hill under the light, and the people going up into it. Christ is shown only as light.",
     en: {
       title: "You have come to Mount Zion",
       quote:
@@ -1186,6 +1194,8 @@ const MV: Movement[] = [
     id: "m5",
     num: "V",
     range: "25–29",
+    scene: "unshaken",
+    art: "3D · R3F — columns, walls and roofs shake and fall away while fire runs along the ground. What remains is the city in added white on its hill, under the light.",
     en: {
       title: "A kingdom that cannot be shaken",
       quote:
@@ -1496,6 +1506,7 @@ const COPY: Record<Lang, ChapterCopy> = {
 
 export const chapter12: ChapterContent = {
   number: 12,
+  setting: "vase",
   copy: COPY,
   movements: MV,
   summary: SUM,

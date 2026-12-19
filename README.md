@@ -4,7 +4,7 @@ A bilingual (English / 한국어), verse-by-verse study of the letter to the Heb
 working through it one chapter at a time. Each chapter pairs the Scripture text with word studies, commentary,
 Old and New Testament threads, and a 3D scene for each movement of the passage.
 
-All thirteen chapters are live. Chapters 12 and 13 have their text and study notes but no 3D scenes yet.
+All thirteen chapters are live, each with its own 3D scenes and a quiz.
 
 ## Features
 

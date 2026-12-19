@@ -12,6 +12,8 @@ const MV: Movement[] = [
     id: "m1",
     num: "I",
     range: "1–6",
+    scene: "welcome",
+    art: "3D · R3F — a shadow theatre lit by one lamp. A guest is welcomed to a table of bread, and along the screen a visitor brings a basket to a barred prison window.",
     en: {
       title: "Let brotherly love continue",
       quote: "“I will never leave you nor forsake you.”",
@@ -314,6 +316,8 @@ const MV: Movement[] = [
     id: "m2",
     num: "II",
     range: "7–8",
+    scene: "same",
+    art: "3D · R3F — the lamp behind the screen stays still and bright while three teachers carrying scrolls walk across one after another and leave; a few listeners stay seated in its light. Christ is shown only as that light, with no human outline.",
     en: {
       title: "The same yesterday and today and forever",
       quote: "“Jesus Christ is the same yesterday and today and forever.”",
@@ -385,6 +389,8 @@ const MV: Movement[] = [
     id: "m3",
     num: "III",
     range: "9–14",
+    scene: "outside",
+    art: "3D · R3F — a walled camp of tents with its gate on one side; outside it, on a bare hill, the light. People walk out through the gate and go to it. Christ is shown only as that light.",
     en: {
       title: "Outside the camp",
       quote:
@@ -617,6 +623,8 @@ const MV: Movement[] = [
     id: "m4",
     num: "IV",
     range: "15–19",
+    scene: "praise",
+    art: "3D · R3F — a row of people raise their hands one after another, then a basket of bread passes from hand to hand along the row.",
     en: {
       title: "A sacrifice of praise",
       quote:
@@ -736,6 +744,8 @@ const MV: Movement[] = [
     id: "m5",
     num: "V",
     range: "20–25",
+    scene: "shepherd",
+    art: "3D · R3F — sheep come in from both sides of the screen and gather round the light on the hill until the whole flock rests there. The great shepherd is shown only as light, with no human outline.",
     en: {
       title: "The God of peace",
       quote:
@@ -958,6 +968,7 @@ const COPY: Record<Lang, ChapterCopy> = {
 
 export const chapter13: ChapterContent = {
   number: 13,
+  setting: "theatre",
   copy: COPY,
   movements: MV,
   summary: SUM,
