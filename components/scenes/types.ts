@@ -70,4 +70,16 @@ export type SceneId =
   | "receivedBack"
   | "invisible"
   | "notWorthy"
-  | "apartFromUs";
+  | "apartFromUs"
+  | "heroVase"
+  | "race"
+  | "trained"
+  | "birthright"
+  | "zion"
+  | "unshaken"
+  | "heroTheatre"
+  | "welcome"
+  | "same"
+  | "outside"
+  | "praise"
+  | "shepherd";

@@ -68,6 +68,9 @@ const HERO_ART: Record<Setting, string> = {
   wall: "3D · R3F — a limewashed wall in hard sun where everything is a cast shadow: the curtain stands open and light pours through it, and people draw near from both sides",
   cloth:
     "3D · R3F — a long embroidered cloth under a raking lamp, with the people of faith stitched in wool along its length. It moves past the ark, the tents, the sea and Jericho to a line of witnesses and stops unfinished at bare linen, where a needle waits. Christ is shown only as the light at its far edge, with no human outline",
+  vase: "3D · R3F — a black-figure frieze on a terracotta jar: runners race past tiers of witnesses toward the light at the finish between two columns. Christ is shown only as that light, in added white, with no human outline",
+  theatre:
+    "3D · R3F — a shadow theatre lit by one lamp behind the screen: a host stands in an open door as a stranger arrives with his staff. Christ is shown only as the lamp’s light, with no human outline",
 };
 
 export function ChapterPage({
@@ -223,7 +226,9 @@ export function ChapterPage({
           onBegin={() => go(movements[0].id)}
           onMap={() => go("map")}
           artNote={
-            showArtNotes && !isMobile ? HERO_ART[chapter.setting] : undefined
+            showArtNotes && !isMobile && chapter.setting
+              ? HERO_ART[chapter.setting]
+              : undefined
           }
           reduceMotion={reduceMotion}
         />

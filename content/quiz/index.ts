@@ -14,6 +14,8 @@ const loaders: Record<number, () => Promise<QuizQuestion[]>> = {
   9: () => import("./9").then((m) => m.quiz9),
   10: () => import("./10").then((m) => m.quiz10),
   11: () => import("./11").then((m) => m.quiz11),
+  12: () => import("./12").then((m) => m.quiz12),
+  13: () => import("./13").then((m) => m.quiz13),
 };
 
 /**
@@ -32,6 +34,8 @@ export const QUIZ_COUNTS: Readonly<Record<number, number>> = {
   9: 9,
   10: 9,
   11: 10,
+  12: 10,
+  13: 9,
 };
 
 export const QUIZ_CHAPTERS: readonly number[] = Object.keys(loaders)
